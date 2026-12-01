@@ -1,16 +1,14 @@
-## Hi there 👋
+# Yasmine Makia — Data Analyst
 
-<!--
-**yasmakia/yasmakia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst basée à Paris. Avec un parcours en développement full stack et en pilotage de produit digital, je transforme les données marketing et produit en décisions concrètes.
 
-Here are some ideas to get you started:
+## 🛠️ Outils
+SQL · Python (pandas) · BigQuery · Power BI · GA4 · Google Tag Manager · Google Sheets / Apps Script
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Projets
+- **[ga4-bigquery-ecommerce-analysis](https://github.com/yasmakia/ga4-bigquery-ecommerce-analysis)** : analyse SQL des données GA4 dans BigQuery (trafic, funnel d'achat, CA par source) + recommandations
+- **[ai-marketing-report](https://github.com/yasmakia/ai-marketing-report)** : rapport marketing automatique GA4 → Google Sheets → IA
+- **[gtm-container-audit](https://github.com/yasmakia/gtm-container-audit)** : audit automatique d'un conteneur Google Tag Manager
+
+## 📫 Contact
+Ouverte aux opportunités Data Analyst — Paris / Île-de-France.
