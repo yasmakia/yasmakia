@@ -29,7 +29,7 @@ Basée à Paris. Profil hybride : développement web, product ownership, data et
 
 ## ✍️ Derniers articles
 
-- *Bientôt : « Construire un RAG sur une documentation technique : ce qui a cassé »*
+- 📝 [I built a RAG assistant that answers GA4 and GTM tracking questions](https://dev.to/yasmakia/i-built-a-rag-assistant-that-answers-ga4-and-gtm-tracking-questions-3pkm) — dev.to
 
 ---
 
