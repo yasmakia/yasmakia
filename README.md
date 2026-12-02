@@ -2,7 +2,7 @@
 
 **Je rends la donnée marketing fiable, puis je la rends exploitable avec l'IA.**
 
-Basée à Paris. Ancienne développeuse full stack, puis Digital Product Owner (Kohler — Jacob Delafon). Je fais le lien entre le tracking, la data et les LLM : je sais implémenter, analyser et automatiser.
+Basée à Paris. Ancienne développeuse full stack, puis Digital Product Owner. Je fais le lien entre le tracking, la data et les LLM : je sais implémenter, analyser et automatiser.
 
 🌐 **[yasminemakia.com](https://yasminemakia.com)** · ✉️ [makiayasmina@gmail.com](mailto:makiayasmina@gmail.com)
 
