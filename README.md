@@ -1,4 +1,4 @@
-# Yasmine Makia — Analytics Engineer · Tracking GA4/GTM · Data & IA (RAG/LLM)
+# Yasmine Makia — Data Analyst · Tracking GA4/GTM · Data & IA (RAG/LLM)
 
 **Je rends la donnée marketing fiable, puis je la rends exploitable avec l'IA.**
 
